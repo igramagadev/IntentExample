@@ -5,4 +5,5 @@
     <string name="main">Главная страница</string>
     <string name="load_text">Загрузка</string>
     <string name="procent">0%</string>
+    <string name="btn_main">Нажми меня</string>
 </resources>

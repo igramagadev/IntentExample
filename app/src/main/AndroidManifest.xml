@@ -15,6 +15,9 @@
             android:name=".AboutActivity"
             android:exported="false" />
         <activity
+            android:name=".ListActivity"
+            android:exported="false" />
+        <activity
             android:name=".SplashActivity"
             android:exported="true">
             <intent-filter>
